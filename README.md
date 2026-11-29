@@ -30,9 +30,9 @@ session or "dispatching browser events" from your Livewire components. Just disp
 
 </td><td>
 
-| | 8.2 | 8.3 | 8.4 | 8.5
-|-|-|-|-|-|
-| 1.0 - ∞ | ✅ | ✅ | ✅ | ✅ |
+| | 8.2 | 8.3 | 8.4 | 8.5 | 8.6
+|-|-|-|-|-|-|
+| 1.0 - ∞ | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 </td><td>
 
