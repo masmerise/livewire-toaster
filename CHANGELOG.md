@@ -2,6 +2,16 @@
 
 All notable changes to `livewire-toaster` will be documented in this file.
 
+## 2.11.0 - 2026-11-29
+
+### Added
+
+- PHP 8.6 support
+
+### Removed
+
+- Laravel 11 support
+
 ## 2.9.0 - 2026-01-17
 
 ### Added
