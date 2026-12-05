@@ -39,7 +39,8 @@ session or "dispatching browser events" from your Livewire components. Just disp
 | | 10 | 11 | 12 | 13
 |-|-|-|-|-|
 | 1.0 - 2.1 * | ✅ | ❌ | ❌ | ❌
-| 2.2 - ∞ | ❌ | ✅ | ✅ | ✅
+| 2.2 - 2.10 | ❌ | ✅ | ✅ | ✅
+| 2.11 - ∞ | ❌ | ❌ | ✅ | ✅
 
 </tr> </table>
 
