@@ -22,6 +22,9 @@ jobs:
         exclude:
           - laravel: '13'
             php: 8.2
+          # Laravel 12 still emits PHP 8.6 deprecations (spl_object_hash, create_sid)
+          - laravel: 12
+            php: 8.6
 
     name: PHP ${{ matrix.php }} - Laravel ${{ matrix.laravel }}
 
